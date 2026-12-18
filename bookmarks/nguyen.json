@@ -1,5 +1,23 @@
 [
   {
+    "id": "bm_1797618970982",
+    "num": 188,
+    "url": "https://www.facebook.com/share/p/1JSP5fxfLt/",
+    "source": "facebook",
+    "source_label": "Facebook",
+    "author": "",
+    "title": "Trần Vũ",
+    "text": "Nhiều anh em nhắn hỏi xài voice gì thì em xài vieneu tts v3 turbo thôi, mà build riêng bản rust siêu nhẹ chạy CPU + RAM. Vì chạy Rust nên bỏ qua luôn Pytorch mà chạy thẳng vào ngôn ngữ máy, thời gian...",
+    "image": "https://scontent-fra5-1.xx.fbcdn.net/v/t39.30808-6/937482421_10240313934799018_7054209951117558181_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1152&ctp=p600x600&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=b96d88&_nc_ohc=lw_5fxoYESsQ7kNvwHgHOtr&_nc_oc=AdrXbNsim90GXX_u2EkoD0qy2PAsl959tKNtr1JgO9JphPV6keo6WTr4Sag7TBYJEhY&_nc_zt=23&_nc_ht=scontent-fra5-1.xx&_nc_gid=P756t_QQHMwigl99WH2_DQ&_nc_ss=7030f&oh=00_AQXiba7z5jt3SinzkXBSP7ncxOnlHgHmyk66MvKZKITtXQ&oe=6B2B534C",
+    "note": "",
+    "tags": [],
+    "read": false,
+    "read_at": null,
+    "saved_by": "Nguyên",
+    "saved_by_slug": "nguyen",
+    "saved_at": "2026-12-18T18:36:10.987Z"
+  },
+  {
     "id": "bm_1797542796145",
     "num": 187,
     "url": "https://www.facebook.com/100001249600168/posts/30098733719751552/?app=fbl",
